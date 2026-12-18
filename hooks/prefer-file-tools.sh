@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 strip_filter='.tool_input.command // empty | gsub($sq + "[^" + $sq + "]*" + $sq; "") | gsub($dq + "[^" + $dq + "]*" + $dq; "") | gsub("[0-9]*>+ */dev/null"; "") | gsub("[0-9]*>&[0-9]+"; "")'
 input=$(cat)
 command=$(jq -r '.tool_input.command // empty' <<<"$input")
