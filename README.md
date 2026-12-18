@@ -1,4 +1,4 @@
-# AI workflow prompts
+# agent-armory
 
 My prompts for agent-driven work, based on Mitchell Hashimoto's workflow. Each file is the raw prompt, so `pbcopy < loop/plan.md` copies it ready to paste. Text in <angle brackets> is filled in each time.
 
