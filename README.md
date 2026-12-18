@@ -40,6 +40,13 @@ The main loop: `loop/spec.md` in one session, then `loop/plan.md` in a new sessi
 - Keep the hard, skill-building work for yourself. Don't run agents just to be running them.
 - He started with one agent at a time and grew to dozens only after the loop worked.
 
+## Skills
+
+Claude Code skills, copied from `~/.claude/skills`:
+
+- `skills/guideme`: turns a bug or change into a step-by-step implementation guide that I follow to write the code myself
+- `skills/tigerstyle`: TigerStyle design guidance and code checks, with the original TigerStyle document in `references/`
+
 ## Reference
 
 - `reference/goated-prompts.md`: his own saved prompts, transcribed from the interview
