@@ -1,4 +1,4 @@
-# agent-armory
+# AgentArmory
 
 My prompts for agent-driven work, based on Mitchell Hashimoto's workflow. Each file is the raw prompt, so `pbcopy < loop/plan.md` copies it ready to paste. Text in <angle brackets> is filled in each time.
 
@@ -46,6 +46,27 @@ Claude Code skills, copied from `~/.claude/skills`:
 
 - `skills/guideme`: turns a bug or change into a step-by-step implementation guide that I follow to write the code myself
 - `skills/tigerstyle`: TigerStyle design guidance and code checks, with the original TigerStyle document in `references/`
+
+## Hooks
+
+- `hooks/prefer-file-tools.sh`: a Claude Code `PreToolUse` hook on Bash. Reading and searching from the shell (`cat`, `grep`, `sed -n`, `awk`) is allowed; writing or editing files from the shell (`sed -i`, `perl -pi`, `>`/`>>` redirects from `cat`, `echo`, `printf`, `sed`, `awk`, `perl`, `tee`, inline scripts that write) is blocked with a message to use the Edit or Write tool. Needs `jq`.
+
+To install, copy it to `~/.claude/hooks/` and add this to `~/.claude/settings.json` under `hooks`:
+
+```json
+"PreToolUse": [
+  {
+    "matcher": "Bash",
+    "hooks": [
+      {
+        "type": "command",
+        "command": "bash ~/.claude/hooks/prefer-file-tools.sh || true",
+        "timeout": 5
+      }
+    ]
+  }
+]
+```
 
 ## Reference
 
