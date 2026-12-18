@@ -1,0 +1,1 @@
+Re-read PLAN.md, including the notes on finished tasks. Based on what we've learned, update the remaining tasks: split, merge, reorder, add, or remove them. Do not change tasks that are done. Show me what you changed and why before anything continues.

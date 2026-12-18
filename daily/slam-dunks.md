@@ -1,0 +1,1 @@
+Read triage/<date>.md and research/ from last night. List the tasks an agent will almost certainly do well on its own: a clear spec, a small change, and a way to verify it. For each, write a ready-to-run task prompt (spec, files, how to verify). Leave out anything that needs a design decision or is risky; list those separately for me.
