@@ -42,10 +42,24 @@ The main loop: `loop/spec.md` in one session, then `loop/plan.md` in a new sessi
 
 ## Skills
 
-Claude Code skills, copied from `~/.claude/skills`:
+Claude Code skills. To install one, copy its folder to `~/.claude/skills/`.
+
+Mine:
 
 - `skills/guideme`: turns a bug or change into a step-by-step implementation guide that I follow to write the code myself
 - `skills/tigerstyle`: TigerStyle design guidance and code checks, with the original TigerStyle document in `references/`
+
+From [mattpocock/skills](https://github.com/mattpocock/skills) at `6634aff` (MIT, license in each folder):
+
+- `skills/teach`: `/teach <topic>` turns the current folder into a learning workspace with a mission, lessons, reference sheets and learning records across sessions
+- `skills/improve-codebase-architecture`: `/improve-codebase-architecture` finds shallow modules in recently changed code, draws before/after diagrams in an HTML report, then grills you on the one you pick. Needs the three skills below
+- `skills/codebase-design`: the deep-module vocabulary (module, interface, seam, adapter, depth, leverage, locality), the deletion test, dependency categories, and design-it-twice with parallel sub-agents
+- `skills/domain-modeling`: keeps a `GLOSSARY.md` of domain terms and ADRs in `docs/adr/` while you design
+- `skills/grilling`: interviews you in rounds, each question with a recommended answer, until every decision in a plan is settled. Fits before `loop/spec.md`
+
+From [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) at `c5fea1e` (Apache-2.0, `LICENSE` and `NOTICE` in the folder):
+
+- `skills/caveman`: `/caveman` makes replies terse to save tokens, keeping every technical fact. Code, commits and docs stay in normal prose. `stop caveman` turns it off
 
 ## Hooks
 
