@@ -61,6 +61,10 @@ From [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) at `c5fea
 
 - `skills/caveman`: `/caveman` makes replies terse to save tokens, keeping every technical fact. Code, commits and docs stay in normal prose. `stop caveman` turns it off
 
+From [janestreet/agent_skills](https://github.com/janestreet/agent_skills) at `45a7e47` (MIT, license in the folder):
+
+- `skills/socratic-tutor`: "teach me", "quiz me" or "drill me" on a topic starts a tutoring session that asks one question at a time, tracks each subskill from 0 to 5, and ends with a final assessment
+
 ## Hooks
 
 - `hooks/prefer-file-tools.sh`: a Claude Code `PreToolUse` hook on Bash. Reading and searching from the shell (`cat`, `grep`, `sed -n`, `awk`) is allowed; writing or editing files from the shell (`sed -i`, `perl -pi`, `>`/`>>` redirects from `cat`, `echo`, `printf`, `sed`, `awk`, `perl`, `tee`, inline scripts that write) is blocked with a message to use the Edit or Write tool. Needs `jq`.
