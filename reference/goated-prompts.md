@@ -1,6 +1,6 @@
 # Mitchell Hashimoto's "Goated Prompts"
 
-Transcribed from his Apple Notes note "Goated Prompts" (dated November 25, 2026), shown on his phone in the interview. Parts cut off on screen are marked [cut off]. Rex is his own terminal app; "hunk diff" is a diff viewer he runs next to each agent.
+Transcribed from his Apple Notes note "Goated Prompts" (dated November 25, 2026), shown on his phone in the interview. Parts cut off on screen are marked [cut off]. Rex is his own terminal app; "hunk diff" is a diff viewer he runs next to each agent. The model version is updated to Opus 5.6; his note says 5.5.
 
 **Simplification:**
 
@@ -16,7 +16,7 @@ Transcribed from his Apple Notes note "Goated Prompts" (dated November 25, 2026)
 >
 > - Find the session that applies to this set of work (confirm with me if uncertain)
 > - Create a new tab per handoff
-> - Within each tab, start the handoff with claude using opus 5.5 medium
+> - Within each tab, start the handoff with claude using opus 5.6 medium
 > - Create a split to the right in each tab which has hunk diff running in the worktree directory it creates (wait for it to exist)
 > - Make sure no handoff commits, leave everything unstaged so we can review.
 >

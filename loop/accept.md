@@ -1,6 +1,6 @@
 I have reviewed and accept task <T5>.
 
-Start a fresh subagent for an adversarial review. Give it only the diff for T5 and the task's spec from PLAN.md, not your reasoning or this conversation. Tell it:
+Start a fresh subagent for an adversarial review. Give it the full diff for the task, including new untracked files, and the task's spec from PLAN.md. It may read the rest of the repo, but do not give it your reasoning, the task's report, or this conversation. Tell it:
 
 "Review this change. Do not write or change any code. Your job is to find what is wrong with it, not to confirm it. Check correctness and bugs, edge cases, behavior it breaks elsewhere, missing parts of the spec, performance, security, platform compatibility, and test coverage. Report each problem with the file, the line, and a concrete case where it fails. If you find nothing real, say so; do not invent issues."
 

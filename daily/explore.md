@@ -1,4 +1,4 @@
-This is a throwaway exploration. Nothing you write here will be merged.
+This is a throwaway exploration. Nothing you write here will be merged. Work in a new git worktree, not in my working tree.
 
 Idea: <describe the vague idea>
 

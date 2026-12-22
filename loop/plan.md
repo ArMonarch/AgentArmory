@@ -22,7 +22,7 @@ For each task write:
 - Review: "read fully" if the result is hard to verify with tests (core logic, concurrency, data, security), otherwise "spot-check"
 - Depends on: tasks that must finish first
 - Parallel: yes/no, whether it can run alongside other tasks without touching the same files
-- Status: todo
+- Status: todo. The full list is todo, in-progress, ready-for-review, blocked (with the reason), done
 
 At the top of PLAN.md: a short overview of the approach, then the open questions and risks I must decide before work starts.
 
