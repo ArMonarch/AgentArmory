@@ -67,7 +67,7 @@ From [janestreet/agent_skills](https://github.com/janestreet/agent_skills) at `4
 
 ## Hooks
 
-- `hooks/prefer-file-tools.sh`: a Claude Code `PreToolUse` hook on Bash. Reading and searching from the shell (`cat`, `grep`, `sed -n`, `awk`) is allowed; writing or editing files from the shell (`sed -i`, `perl -pi`, `>`/`>>` redirects from `cat`, `echo`, `printf`, `sed`, `awk`, `perl`, `tee`, inline scripts that write) is blocked with a message to use the Edit or Write tool. Needs `jq`.
+- `hooks/prefer-file-tools.sh`: a Claude Code `PreToolUse` hook on Bash. Reading and searching from the shell (`cat`, `grep`, `sed -n`, `awk`) is allowed; writing or editing files from the shell (`sed -i`, `perl -pi`, `>`/`>>` redirects from `cat`, `echo`, `printf`, `sed`, `awk`, `perl`, `tee`, inline scripts that write) is blocked with a message to use the Edit or Write tool. Pure bash, no other dependencies.
 
 To install, copy it to `~/.claude/hooks/` and add this to `~/.claude/settings.json` under `hooks`:
 
