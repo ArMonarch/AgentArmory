@@ -11,6 +11,7 @@ My prompts for agent-driven work, based on Mitchell Hashimoto's workflow. Each f
 | 1 | `loop/plan.md` | Orchestrator on the strongest model: SPEC.md to PLAN.md |
 | 2 | `loop/do.md` | Implement one task, leave it unstaged |
 | 2.5 | `loop/dispatch.md` | Orchestrator dispatches parallel tasks and commits approved ones |
+| 2.6 | `loop/dispatch-one.md` | Orchestrator dispatches one named task and commits it when approved |
 | 3 | `loop/inbox.md` | What is waiting for review |
 | 3.5 | `loop/simplify.md` | Simplification pass on a finished diff (his prompt, verbatim) |
 | 4 | `loop/accept.md` | After your own review: adversarial review, then commit |
@@ -26,7 +27,7 @@ My prompts for agent-driven work, based on Mitchell Hashimoto's workflow. Each f
 | 13 | `reports/security-advisory.md` | Verify a security report, judge severity and CVE |
 | 14 | `learning/reproduce-own-work.md` | Redo your own finished change, then compare; turn lessons into AGENTS.md lines with harness/fix-harness.md |
 
-The main loop: `loop/spec.md` in one session, then `loop/plan.md` in a new session, then `loop/dispatch.md` (or `loop/do.md` by hand), review each diff, `loop/simplify.md`, `loop/accept.md`.
+The main loop: `loop/spec.md` in one session, then `loop/plan.md` in a new session, then `loop/dispatch.md` (or `loop/dispatch-one.md` for one task at a time, or `loop/do.md` by hand), review each diff, `loop/simplify.md`, `loop/accept.md`.
 
 ## Rules behind the prompts
 
